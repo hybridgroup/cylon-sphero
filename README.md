@@ -1,14 +1,14 @@
 # Cylon.js For Sphero
 
-Cylon.js (http://cylonjs.com) is a JavaScript framework for robotics, physical computing, and the Internet of Things (IoT).
+Cylon.js (https://cylonjs.com) is a JavaScript framework for robotics, physical computing, and the Internet of Things (IoT).
 
-This module provides an adaptor/driver for the Sphero robot from Orbotix (http://www.gosphero.com/). It uses the Sphero.js module (https://github.com/orbotix/sphero.js) from [@orbotix](https://github.com/orbotix) thank you!
+This module provides an adaptor/driver for the Sphero robot from Sphero (https://www.sphero.com/). It uses the Sphero.js module (https://github.com/sphero-inc/sphero.js) from [@sphero](https://github.com/sphero-inc) thank you!
 
-Want to use Ruby on robots? Check out our sister project Artoo (http://artoo.io)
+Want to use Ruby on robots? Check out our sister project Artoo (https://github.com/hybridgroup/artoo)
 
-Want to use the Go programming language to power your robots? Check out our sister project Gobot (http://gobot.io).
+Want to use the Go programming language to power your robots? Check out our sister project Gobot (https://gobot.io).
 
-[![Build Status](https://secure.travis-ci.org/hybridgroup/cylon-sphero.png?branch=master)](http://travis-ci.org/hybridgroup/cylon-sphero) [![Code Climate](https://codeclimate.com/github/hybridgroup/cylon-sphero/badges/gpa.svg)](https://codeclimate.com/github/hybridgroup/cylon-sphero) [![Test Coverage](https://codeclimate.com/github/hybridgroup/cylon-sphero/badges/coverage.svg)](https://codeclimate.com/github/hybridgroup/cylon-sphero)
+[![Code Climate](https://codeclimate.com/github/hybridgroup/cylon-sphero/badges/gpa.svg)](https://codeclimate.com/github/hybridgroup/cylon-sphero) [![Test Coverage](https://codeclimate.com/github/hybridgroup/cylon-sphero/badges/coverage.svg)](https://codeclimate.com/github/hybridgroup/cylon-sphero)
 
 ## How to Install
 
@@ -46,7 +46,7 @@ Cylon.robot({
 
 In order to allow Cylon.js running on your Mac to access the Sphero, go to "Bluetooth > Open Bluetooth Preferences > Sharing Setup" and make sure that "Bluetooth Sharing" is checked.
 
-Thank you to [@kopipejst](https://github.com/kopipejst) for the above connnection info.
+Thank you to [@kopipejst](https://github.com/kopipejst) for the above connection info.
 
 First pair your computer and Sphero. You can do this using bluetooth preferences. (Sphero won't stay connected)
 
@@ -101,7 +101,7 @@ You should be able to simply pair your Sphero using your normal system tray appl
 
 ### Compatibility
 
-The cylon-sphero module is currently compatible with Node.js versions 0.10.x thru 5.x.
+The cylon-sphero module is currently compatible with Node.js versions 0.10.x through 5.x.
 
 In order to install it with Node.js 5.x+, you will need to have g++ v4.8 or higher.
 
@@ -109,13 +109,13 @@ In order to install it with Node.js 5.x+, you will need to have g++ v4.8 or high
 
 You might want to calibrate the orientation of the Sphero so that it is pointed 'forward'. There are 2 functions that have been added to the Sphero driver to help with this.
 
-Call `startCalibration()` to put the Sphero into 'calibration mode' by turning on the tail LED and turning off the auto-stablization. You can now manually turn the Sphero to so the tail LED is pointed to the rear of the direction in which you want the Sphero to go.
+Call `startCalibration()` to put the Sphero into 'calibration mode' by turning on the tail LED and turning off the auto-stabilization. You can now manually turn the Sphero to so the tail LED is pointed to the rear of the direction in which you want the Sphero to go.
 
-Call `finishCalibration()` to turn off 'calibration mode' by turning off the tail LED and turning back on the auto-stablization. Whichever direction that the tail LED was pointed, is now the rear direction for the Sphero.
+Call `finishCalibration()` to turn off 'calibration mode' by turning off the tail LED and turning back on the auto-stabilization. Whichever direction that the tail LED was pointed, is now the rear direction for the Sphero.
 
 ## Documentation
 
-We're busy adding documentation to our web site at http://cylonjs.com/ please check there as we continue to work on Cylon.js
+We're busy adding documentation to our website at https://cylonjs.com/ please check there as we continue to work on Cylon.js
 
 Thank you!
 
